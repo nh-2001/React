@@ -1,0 +1,116 @@
+.modal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0; 
+    width: 100%;
+    height: 100%;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto;
+    padding: 0px 20px 20px 20px;
+    border-radius: 8px;
+    width: 900px;
+    height: 550px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    justify-content: center;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #000;
+    transition: 1000ms;
+}
+
+.cart-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2b2a2a18;
+    padding: 20px 20px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.fooditem-container {
+    height: 75%;
+}
+
+.fooditem-container p {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: grey;
+}
+
+
+.item-name span {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.item-quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* Space between buttons and number */
+}
+
+.qty-btn {
+    padding: 5px 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.qty-btn:hover {
+    background-color: #0056b3;
+}
+
+.qty {
+    min-width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.checkout-button {
+    border: none;
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.checkout-button:hover {
+      background-color: #45a049;
+}
